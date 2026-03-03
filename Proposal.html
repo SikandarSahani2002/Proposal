@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Someone Special ❤️</title>
+    <style>
+        body {
+            text-align: center;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: Arial;
+            color: white;
+            margin-top: 100px;
+        }
+        h1 {
+            font-size: 50px;
+        }
+        p {
+            font-size: 22px;
+            width: 70%;
+            margin: auto;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 20px;
+        }
+        .yes {
+            background-color: #00ff88;
+        }
+        .no {
+            background-color: red;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Hey My Crush ❤️</h1>
+
+<p>
+From the day I met you, my life changed.  
+Your smile makes my world brighter.  
+I just want to say one thing...<br>
+<br>
+<b>I LOVE YOU NISHI</b>
+</p>
+
+<h2>Will You Be Mine Forever? 💍</h2>
+
+<button class="yes" onclick="alert('Yayyy ❤️ I Love You!')">Yes ❤️</button>
+<button class="no" onmouseover="moveButton()">No 😢</button>
+
+<script>
+function moveButton() {
+    var x = Math.random() * window.innerWidth;
+    var y = Math.random() * window.innerHeight;
+    document.querySelector('.no').style.left = x + 'px';
+    document.querySelector('.no').style.top = y + 'px';
+}
+</script>
+
+</body>
+</html>
